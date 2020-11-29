@@ -1,3 +1,3 @@
 Jökull Freysteinsson
 
-Ég ætla að gera Stærðfræðileg reiknirit. Þau verða um hluta af diffrun og heildun. Forritið verður í python. 
+Ég ætla að gera Stærðfræðileg reiknirit. Það verður um fallarannsóknir með diffrun. Forritið verður í python. 

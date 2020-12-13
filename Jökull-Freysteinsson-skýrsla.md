@@ -1,5 +1,8 @@
 Jökull Freysteinsson
 
+Hæhæ 
+Ég setti inn lokaverkefnið sem er Lokaverkefni2 en ég setti líka inn fyrsta verkefnið sem ég hætti við.
+
 Ég ætla að gera Hjólabúð. Það verður um leit með double linked list og endurkvæmni. Forritið verður í python. 
 
 1.	Forritið á að geta leita að hvort það sé til áhveðið hjól fyrir kúnnan.
